@@ -210,6 +210,11 @@ DATABASES = {
         default=config('DATABASE_URL', default=f'sqlite:///{BASE_DIR / "db.sqlite3"}'),
         conn_max_age=600,
         conn_health_checks=True,
+        # DATABASE_URL points at Neon's "-pooler" endpoint, which is PgBouncer in
+        # transaction mode: a server-side (named) cursor can be routed to a
+        # different backend mid-fetch, so Django's .iterator()/chunked reads
+        # (and dumpdata/loaddata) must not use them. Harmless on SQLite.
+        disable_server_side_cursors=True,
     )
 }
 
