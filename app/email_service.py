@@ -216,11 +216,11 @@ def _base_styles():
 def _header_html():
     # Emails need an absolute image URL; nginx serves collected static files
     # under the site's own domain. alt text covers clients that block images.
-    logo = f"{settings.FRONTEND_URL.rstrip('/')}/static/brand/bridgewaytrades-wordmark-dark.png"
+    logo = f"{settings.FRONTEND_URL.rstrip('/')}/static/brand/bridgewaystrade-logo-dark.png"
     return f"""
     <div class="header">
-        <img src="{logo}" alt="BridgewayTrades" width="200" height="45"
-             style="display:block;height:45px;width:auto;border:0;outline:none;text-decoration:none;color:#ffffff;font-size:20px;font-weight:700;">
+        <img src="{logo}" alt="BridgewayTrades" width="200" height="59"
+             style="display:block;height:59px;width:200px;border:0;outline:none;text-decoration:none;color:#ffffff;font-size:20px;font-weight:700;">
         <div class="header-divider"></div>
     </div>
     """

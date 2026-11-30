@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}BridgewayTrades Admin{% endblock %}</title>
-    <link rel="icon" href="{% static 'brand/favicon.ico' %}" sizes="any">
-    <link rel="icon" type="image/png" sizes="32x32" href="{% static 'brand/favicon-32x32.png' %}">
+    <link rel="icon" href="{% static 'brand/favicon.ico' %}?v=3" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="{% static 'brand/favicon-32x32.png' %}?v=3">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -116,7 +116,7 @@
     <!-- Logo -->
     <div class="px-5 py-5 border-b border-slate-700/50">
         <a href="{% url 'dashboard:dashboard' %}" class="block">
-            <img src="{% static 'brand/bridgewaytrades-wordmark-dark.png' %}" alt="BridgewayTrades" class="h-10 w-auto">
+            <img src="{% static 'brand/bridgewaystrade-logo-dark.png' %}" alt="BridgewayTrades" class="h-10 w-auto">
             <p class="text-[10px] text-slate-400 mt-1.5 tracking-wide">Admin Panel</p>
         </a>
     </div>
